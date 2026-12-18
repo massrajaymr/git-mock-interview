@@ -1,4 +1,1 @@
-This is my application
-Login feature developed by Developer A
-Sign in feature created by Developer B
-This is edited from github
+Payment feature developed
